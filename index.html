@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muse Code Share — Muse Invite Codes Share Karo, Copy Karo</title>
+<meta name="description" content="Muse invite codes share karne aur dhundhne ki free website. Apna code daalo, dusron ka code copy karke Muse join karo.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0b0e1a;--card:#141a30;--card2:#1a2140;--text:#f2f4ff;--muted:#9aa3c7;--accent:#7c5cff;--accent2:#00d4ff;--green:#22c55e;--border:#26305a}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:radial-gradient(1000px 500px at 80% -10%,#2a1e6e 0%,transparent 60%),radial-gradient(800px 400px at 0% 0%,#063a4d 0%,transparent 55%),var(--bg);color:var(--text);min-height:100vh}
+header{max-width:1080px;margin:0 auto;padding:28px 20px 10px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:24px;font-weight:800}.logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-block;background:linear-gradient(90deg,var(--accent),#5a3df0);color:#fff;border:none;padding:12px 22px;border-radius:12px;font-size:15px;font-weight:700;cursor:pointer;text-decoration:none;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 25px rgba(124,92,255,.4)}
+.hero{max-width:1080px;margin:0 auto;padding:50px 20px 30px;text-align:center}
+.hero h1{font-size:clamp(32px,6vw,56px);line-height:1.15;font-weight:900}
+.hero h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);font-size:18px;margin:18px auto 0;max-width:640px;line-height:1.6}
+.stats{display:flex;gap:14px;justify-content:center;margin-top:30px;flex-wrap:wrap}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:16px 28px;min-width:140px}
+.stat b{font-size:28px;display:block}.stat small{color:var(--muted)}
+.wrap{max-width:1080px;margin:0 auto;padding:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;margin-bottom:24px}
+.card h2{font-size:22px;margin-bottom:6px}.card p.sub{color:var(--muted);margin-bottom:18px;line-height:1.5}
+.form{display:flex;gap:12px;flex-wrap:wrap}
+input[type=text]{flex:1;min-width:200px;background:var(--card2);border:1px solid var(--border);color:var(--text);padding:14px 16px;border-radius:12px;font-size:16px;outline:none;text-transform:uppercase;letter-spacing:2px;font-weight:700}
+input[type=text]:focus{border-color:var(--accent)}
+input.name{text-transform:none;letter-spacing:0;font-weight:400;flex:.7}
+.search{width:100%;text-transform:none!important;letter-spacing:0!important;font-weight:400!important;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.code-card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--border);border-radius:16px;padding:20px;text-align:center;transition:.2s}
+.code-card:hover{border-color:var(--accent);transform:translateY(-3px)}
+.code-card .code{font-size:30px;font-weight:900;letter-spacing:4px;margin:8px 0}
+.code-card .who{color:var(--muted);font-size:13px}
+.copy{margin-top:14px;width:100%;background:var(--green);color:#fff;border:none;padding:11px;border-radius:10px;font-weight:700;font-size:15px;cursor:pointer;transition:.2s}
+.copy:hover{filter:brightness(1.1)}.copy.done{background:#15803d}
+.badge{display:inline-block;background:rgba(124,92,255,.18);color:#b7a6ff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:99px;letter-spacing:1px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.step{background:var(--card2);border-radius:16px;padding:20px}.step b{font-size:28px}
+.step h3{margin:8px 0 6px}.step p{color:var(--muted);line-height:1.5;font-size:14px}
+.empty{text-align:center;color:var(--muted);padding:30px}
+footer{text-align:center;color:var(--muted);padding:30px 20px 40px;font-size:13px;line-height:1.7}
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--green);color:#fff;padding:14px 26px;border-radius:12px;font-weight:700;transition:.3s;opacity:0;z-index:9}
+.toast.show{transform:translateX(-50%);opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">✦ Muse <span>Code Share</span></div>
+  <a class="btn" href="#share">+ Apna Code Share Karo</a>
+</header>
+
+<section class="hero">
+  <h1>Muse Invite Code<br><span>Share Karo, Copy Karo</span></h1>
+  <p>Apna Muse invite code yahan daalo taaki log use kar sakein. Code chahiye to neeche list se ek click me copy karo aur Muse join karo.</p>
+  <div class="stats">
+    <div class="stat"><b id="totalCodes">–</b><small>Codes available</small></div>
+    <div class="stat"><b>Free</b><small>Koi charge nahi</small></div>
+    <div class="stat"><b>1 Click</b><small>Copy button</small></div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="card" id="share">
+    <h2>📤 Apna Code Share Karo</h2>
+    <p class="sub">Apna Muse invite code likho aur Share dabao. GitHub par ek page khulega (share karne ke liye GitHub login lagega, code copy karne ke liye koi login nahi), wahan Submit karte hi tumhara code neeche list me aa jayega.</p>
+    <div class="form">
+      <input type="text" id="myCode" maxlength="12" placeholder="APNA CODE (jaise ABC123)">
+      <input type="text" id="myName" class="name" maxlength="30" placeholder="Tumhara naam (optional)">
+      <button class="btn" onclick="shareCode()">Share Karo →</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>🎁 Available Codes</h2>
+    <p class="sub">Koi bhi code copy karo aur Muse app me invite code wali jagah par daal do.</p>
+    <input type="text" class="search" id="search" placeholder="🔍 Code ya naam search karo...">
+    <div class="grid" id="grid"><div class="empty">Codes load ho rahe hain...</div></div>
+  </div>
+
+  <div class="card">
+    <h2>Kaise kaam karta hai?</h2>
+    <p class="sub">Teen simple step:</p>
+    <div class="steps">
+      <div class="step"><b>1️⃣</b><h3>Code Copy Karo</h3><p>Upar list me se kisi code par Copy button dabao.</p></div>
+      <div class="step"><b>2️⃣</b><h3>Muse Kholo</h3><p>Muse app ya website par jao aur invite code wala option kholo.</p></div>
+      <div class="step"><b>3️⃣</b><h3>Code Daalo, Join Karo</h3><p>Copy kiya code paste karo aur Muse use karna shuru karo. Apna code mile to yahan share kar do!</p></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  Muse Code Share — community ke liye banayi gayi free website.<br>
+  Ye Meta / Muse ki official website nahi hai. Codes users khud share karte hain; koi code kaam na kare to dusra try karo.
+</footer>
+<div class="toast" id="toast">✅ Code copy ho gaya!</div>
+
+<script>
+const OWNER="rajantrendingnews-eng", REPO="muse-code-share";
+const seed=[{code:"JU35YV",name:"Site Owner"},{code:"NV14M8",name:"Site Owner"}];
+let all=[...seed];
+function esc(s){return String(s||'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
+function render(list){
+  document.getElementById('totalCodes').textContent=all.length;
+  const g=document.getElementById('grid');
+  if(!list.length){g.innerHTML='<div class="empty">Koi code nahi mila. Pehla code tum share karo! 👆</div>';return;}
+  g.innerHTML=list.map(c=>`<div class="code-card"><span class="badge">MUSE INVITE</span><div class="code">${esc(c.code)}</div><div class="who">by ${esc(c.name||'Anonymous')}</div><button class="copy" onclick="copyCode(this,'${esc(c.code)}')">📋 Copy Code</button></div>`).join('');
+}
+function copyCode(btn,code){
+  navigator.clipboard.writeText(code).then(()=>{
+    btn.textContent='✅ Copied!';btn.classList.add('done');
+    const t=document.getElementById('toast');t.classList.add('show');
+    setTimeout(()=>{btn.textContent='📋 Copy Code';btn.classList.remove('done');t.classList.remove('show')},1800);
+  });
+}
+function shareCode(){
+  const code=document.getElementById('myCode').value.trim().toUpperCase();
+  const name=document.getElementById('myName').value.trim();
+  if(!/^[A-Z0-9]{4,12}$/.test(code)){alert('Sahi code likho — sirf letters aur numbers, 4-12 character.');return;}
+  const title=encodeURIComponent('CODE: '+code+(name?' | '+name:''));
+  const body=encodeURIComponent('Mera Muse invite code: '+code+'\nNaam: '+(name||'Anonymous')+'\n\nSubmit dabate hi ye code website ki list me aa jayega.');
+  window.open(`https://github.com/${OWNER}/${REPO}/issues/new?title=${title}&body=${body}`,'_blank');
+}
+document.getElementById('search').addEventListener('input',e=>{
+  const q=e.target.value.toLowerCase();
+  render(all.filter(c=>c.code.toLowerCase().includes(q)||(c.name||'').toLowerCase().includes(q)));
+});
+fetch(`https://api.github.com/repos/${OWNER}/${REPO}/issues?state=open&per_page=100`)
+ .then(r=>r.ok?r.json():[])
+ .then(issues=>{
+   const seen=new Set(all.map(c=>c.code));
+   issues.forEach(i=>{
+     if(i.pull_request)return;
+     const m=(i.title||'').match(/CODE:\s*([A-Za-z0-9]{4,12})\s*(?:\|\s*(.+))?/);
+     if(m&&!seen.has(m[1].toUpperCase())){all.push({code:m[1].toUpperCase(),name:(m[2]||i.user.login).trim()});seen.add(m[1].toUpperCase());}
+   });
+   render(all);
+ }).catch(()=>render(all));
+render(all);
+</script>
+</body>
+</html>
