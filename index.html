@@ -3,8 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muse Code Share — Muse Invite Codes Share Karo, Copy Karo</title>
-<meta name="description" content="Muse invite codes share karne aur dhundhne ki free website. Apna code daalo, dusron ka code copy karke Muse join karo.">
+<title>Free Muse Invite Codes — Muse Code Share | Code Copy Karo, Apna Share Karo</title>
+<meta name="description" content="Free Muse invite codes ki community list — ek click me code copy karo, bina login. Apna Muse invite code bhi share karo taaki dusre join kar sakein. Muse invite code, referral code, free Muse code.">
+<meta name="keywords" content="Muse invite code, free Muse code, Muse referral code, Muse code share, Muse invite, Muse join code">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://rajantrendingnews-eng.github.io/muse-code-share/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free Muse Invite Codes — Muse Code Share">
+<meta property="og:description" content="Ek click me free Muse invite code copy karo, bina login. Apna code bhi share karo.">
+<meta property="og:url" content="https://rajantrendingnews-eng.github.io/muse-code-share/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Free Muse Invite Codes — Muse Code Share">
+<meta name="twitter:description" content="Ek click me free Muse invite code copy karo, bina login. Apna code bhi share karo.">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#0b0e1a;--card:#141a30;--card2:#1a2140;--text:#f2f4ff;--muted:#9aa3c7;--accent:#7c5cff;--accent2:#00d4ff;--green:#22c55e;--border:#26305a}
@@ -85,7 +95,7 @@ footer{text-align:center;color:var(--muted);padding:30px 20px 40px;font-size:13p
     <div class="steps">
       <div class="step"><b>1️⃣</b><h3>Code Copy Karo</h3><p>Upar list me se kisi code par Copy button dabao.</p></div>
       <div class="step"><b>2️⃣</b><h3>Muse Kholo</h3><p>Muse app ya website par jao aur invite code wala option kholo.</p></div>
-      <div class="step"><b>3️⃣</b><h3>Code Daalo, Join Karo</h3><p>Copy kiya code paste karo aur Muse use karna shuru karo. Apna code mile to yahan share kar do!</p></div>
+      <div class="step"><b>3️⃣</b><h3>Code Daalo, Join Karo</h3><p>Copy kiya code paste karo aur Muse use karna shuru karo. Tip: join karne ke 48 ghante ke andar Settings me code redeem kar lo. Apna code mile to yahan share kar do!</p></div>
     </div>
   </div>
 </div>
@@ -132,8 +142,12 @@ fetch(`https://api.github.com/repos/${OWNER}/${REPO}/issues?state=open&per_page=
    const seen=new Set(all.map(c=>c.code));
    issues.forEach(i=>{
      if(i.pull_request)return;
-     const m=(i.title||'').match(/CODE:\s*([A-Za-z0-9]{4,12})\s*(?:\|\s*(.+))?/);
-     if(m&&!seen.has(m[1].toUpperCase())){all.push({code:m[1].toUpperCase(),name:(m[2]||i.user.login).trim()});seen.add(m[1].toUpperCase());}
+     const t=i.title||'';
+     let code=null,name=null;
+     const m=t.match(/CODE:\s*([A-Za-z0-9]{4,12})\s*(?:\|\s*(.+))?/);
+     if(m){code=m[1].toUpperCase();name=m[2];}
+     else{const g=t.match(/\b(?=[A-Z0-9]{6}\b)(?=.*\d)(?=.*[A-Z])[A-Z0-9]{6}\b/);if(g)code=g[0];}
+     if(code&&!seen.has(code)){all.push({code:code,name:(name||i.user.login).trim()});seen.add(code);}
    });
    render(all);
  }).catch(()=>render(all));
