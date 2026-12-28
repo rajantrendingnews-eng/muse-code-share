@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rajantrendingnews-eng.github.io/muse-code-share/sitemap.xml
