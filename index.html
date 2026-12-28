@@ -15,6 +15,14 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Free Muse Invite Codes — Muse Code Share">
 <meta name="twitter:description" content="Ek click me free Muse invite code copy karo, bina login. Apna code bhi share karo.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Muse invite code free me kahan milega?","acceptedAnswer":{"@type":"Answer","text":"Muse Code Share website par community ke share kiye hue free Muse invite codes ki list hai. Koi bhi code ek click me copy karo, bina login, bina paise diye."}},
+{"@type":"Question","name":"Muse invite code kaise use / redeem karein?","acceptedAnswer":{"@type":"Answer","text":"Muse join karne ke 48 ghante ke andar code redeem karo. Mobile app me Settings > Redeem referral code, aur web par Settings > General > Usage > Redeem invite code me code daal kar confirm karo. Sirf link kholne se code apply nahi hota."}},
+{"@type":"Question","name":"Code kaam na kare to kya karein?","acceptedAnswer":{"@type":"Answer","text":"Har code ki limited uses hoti hain. Ek code kaam na kare to list se dusra code copy karke try karo. Codes bilkul free hain, kisi ko paise mat do."}},
+{"@type":"Question","name":"Apna Muse invite code kaise share karein?","acceptedAnswer":{"@type":"Answer","text":"Website par apna code likho aur Share dabao. GitHub par ek page khulega, wahan Submit karte hi tumhara code list me aa jayega. Share karne ke liye GitHub login lagega, code copy karne ke liye koi login nahi."}}
+]}
+</script>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#0b0e1a;--card:#141a30;--card2:#1a2140;--text:#f2f4ff;--muted:#9aa3c7;--accent:#7c5cff;--accent2:#00d4ff;--green:#22c55e;--border:#26305a}
@@ -69,6 +77,12 @@ footer{text-align:center;color:var(--muted);padding:30px 20px 40px;font-size:13p
     <div class="stat"><b>Free</b><small>Koi charge nahi</small></div>
     <div class="stat"><b>1 Click</b><small>Copy button</small></div>
   </div>
+  <p style="margin-top:22px">Doston ko bhi batao — website share karo:</p>
+  <div class="stats" style="margin-top:12px">
+    <a class="btn" target="_blank" rel="noopener" href="https://wa.me/?text=Free%20Muse%20invite%20codes%20yahan%20milte%20hain%2C%20ek%20click%20me%20copy%20karo%3A%20https%3A%2F%2Frajantrendingnews-eng.github.io%2Fmuse-code-share%2F">WhatsApp par Share</a>
+    <a class="btn" target="_blank" rel="noopener" href="https://t.me/share/url?url=https%3A%2F%2Frajantrendingnews-eng.github.io%2Fmuse-code-share%2F&text=Free%20Muse%20invite%20codes%20%E2%80%94%20ek%20click%20me%20copy%20karo">Telegram par Share</a>
+    <button class="btn" onclick="copySiteLink(this)">🔗 Website Link Copy</button>
+  </div>
 </section>
 
 <div class="wrap">
@@ -98,6 +112,16 @@ footer{text-align:center;color:var(--muted);padding:30px 20px 40px;font-size:13p
       <div class="step"><b>3️⃣</b><h3>Code Daalo, Join Karo</h3><p>Copy kiya code paste karo aur Muse use karna shuru karo. Tip: join karne ke 48 ghante ke andar Settings me code redeem kar lo. Apna code mile to yahan share kar do!</p></div>
     </div>
   </div>
+  <div class="card">
+    <h2>❓ Aksar poochhe jaane wale sawaal (FAQ)</h2>
+    <p class="sub">Muse invite code ke baare me zaroori baatein:</p>
+    <div class="steps">
+      <div class="step"><h3>Code free hai kya?</h3><p>Haan, yahan ke saare Muse invite codes community ne free share kiye hain. Code copy karne ke liye koi login ya paise nahi lagte. Kisi ko code ke paise mat do.</p></div>
+      <div class="step"><h3>Redeem kaise karein?</h3><p>Join karne ke 48 ghante ke andar redeem karo — App: Settings &gt; Redeem referral code. Web: Settings &gt; General &gt; Usage &gt; Redeem invite code. Sirf link kholne se code apply nahi hota, code manually daalna padta hai.</p></div>
+      <div class="step"><h3>Code kaam na kare to?</h3><p>Har code ki limited uses hoti hain, kuch codes khatam ho sakte hain. Ek kaam na kare to upar list se dusra code copy karke try karo. Naye codes roz judte hain.</p></div>
+      <div class="step"><h3>Apna code share kaise karein?</h3><p>Upar "Apna Code Share Karo" me code likho aur Share dabao. GitHub par Submit karte hi code list me aa jayega (share ke liye GitHub login lagega).</p></div>
+    </div>
+  </div>
 </div>
 
 <footer>
@@ -124,6 +148,13 @@ function copyCode(btn,code){
     setTimeout(()=>{btn.textContent='📋 Copy Code';btn.classList.remove('done');t.classList.remove('show')},1800);
   });
 }
+function copySiteLink(btn){
+  navigator.clipboard.writeText('https://rajantrendingnews-eng.github.io/muse-code-share/').then(()=>{
+    btn.textContent='✅ Link Copy Ho Gaya!';
+    const t=document.getElementById('toast');t.textContent='✅ Website link copy ho gaya!';t.classList.add('show');
+    setTimeout(()=>{btn.textContent='🔗 Website Link Copy';t.classList.remove('show')},1800);
+  });
+}
 function shareCode(){
   const code=document.getElementById('myCode').value.trim().toUpperCase();
   const name=document.getElementById('myName').value.trim();
@@ -146,7 +177,11 @@ fetch(`https://api.github.com/repos/${OWNER}/${REPO}/issues?state=open&per_page=
      let code=null,name=null;
      const m=t.match(/CODE:\s*([A-Za-z0-9]{4,12})\s*(?:\|\s*(.+))?/);
      if(m){code=m[1].toUpperCase();name=m[2];}
-     else{const g=t.match(/\b(?=[A-Z0-9]{6}\b)(?=.*\d)(?=.*[A-Z])[A-Z0-9]{6}\b/);if(g)code=g[0];}
+     else{
+       const stop=new Set(['INVITE','TOKENS','REDEEM','WITHIN','PLEASE','GITHUB','UPDATE','SHARED','MUTUAL','WELCOME','SETTING']);
+       const toks=(t.match(/\b[A-Z0-9]{6}\b/g)||[]).filter(x=>!stop.has(x));
+       code=toks.find(x=>/\d/.test(x)&&/[A-Z]/.test(x))||toks[0]||null;
+     }
      if(code&&!seen.has(code)){all.push({code:code,name:(name||i.user.login).trim()});seen.add(code);}
    });
    render(all);
